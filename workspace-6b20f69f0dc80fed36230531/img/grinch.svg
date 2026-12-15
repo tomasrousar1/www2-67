@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420" role="img">
+  <title>Naštvaný zelený vánoční tvor se Santovou čepicí</title>
+  <defs>
+    <radialGradient id="bod" cx="48%" cy="34%" r="72%">
+      <stop offset="0%" stop-color="#63e88a"/>
+      <stop offset="65%" stop-color="#31b45c"/>
+      <stop offset="100%" stop-color="#1b7a3c"/>
+    </radialGradient>
+    <linearGradient id="hatg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ef3340"/>
+      <stop offset="100%" stop-color="#9e0f1a"/>
+    </linearGradient>
+    <linearGradient id="treeg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#39c46a"/>
+      <stop offset="100%" stop-color="#146b34"/>
+    </linearGradient>
+  </defs>
+
+  <ellipse cx="320" cy="394" rx="195" ry="20" fill="rgba(0,0,0,.35)"/>
+
+  <!-- vánoční stromeček -->
+  <g>
+    <rect x="516" y="330" width="18" height="42" rx="4" fill="#7a4a1e"/>
+    <polygon points="525,212 470,302 580,302" fill="url(#treeg)"/>
+    <polygon points="525,242 480,322 570,322" fill="url(#treeg)"/>
+    <polygon points="525,270 492,340 558,340" fill="url(#treeg)"/>
+    <polygon points="525,196 511,218 539,218" fill="#ffd166"/>
+    <circle cx="500" cy="284" r="6" fill="#ef3340"/>
+    <circle cx="552" cy="302" r="6" fill="#ffd166"/>
+    <circle cx="520" cy="322" r="6" fill="#63c8ff"/>
+  </g>
+
+  <!-- tělo a packy -->
+  <ellipse cx="176" cy="300" rx="30" ry="46" fill="url(#bod)" transform="rotate(-20 176 300)"/>
+  <ellipse cx="464" cy="300" rx="30" ry="46" fill="url(#bod)" transform="rotate(20 464 300)"/>
+  <ellipse cx="320" cy="258" rx="150" ry="146" fill="url(#bod)"/>
+
+  <!-- chlupy na hlavě -->
+  <g fill="url(#bod)">
+    <polygon points="252,130 268,90 286,132"/>
+    <polygon points="300,120 320,76 342,122"/>
+    <polygon points="352,130 372,92 390,134"/>
+  </g>
+
+  <!-- oči -->
+  <ellipse cx="264" cy="218" rx="42" ry="36" fill="#f3fff5"/>
+  <ellipse cx="376" cy="218" rx="42" ry="36" fill="#f3fff5"/>
+  <ellipse cx="268" cy="222" rx="19" ry="21" fill="#ffd166"/>
+  <ellipse cx="372" cy="222" rx="19" ry="21" fill="#ffd166"/>
+  <ellipse cx="268" cy="222" rx="7" ry="17" fill="#141414"/>
+  <ellipse cx="372" cy="222" rx="7" ry="17" fill="#141414"/>
+
+  <!-- našponované obočí -->
+  <path d="M212 184 Q264 178 300 202" stroke="#0f3d22" stroke-width="15" fill="none" stroke-linecap="round"/>
+  <path d="M428 184 Q376 178 340 202" stroke="#0f3d22" stroke-width="15" fill="none" stroke-linecap="round"/>
+
+  <!-- mrzutá pusa -->
+  <path d="M262 306 Q320 356 378 306" stroke="#141414" stroke-width="10" fill="none" stroke-linecap="round"/>
+  <polygon points="300,318 312,340 324,318" fill="#ffffff"/>
+  <polygon points="330,318 342,338 354,318" fill="#ffffff"/>
+
+  <!-- Santova čepice -->
+  <path d="M196 150 Q320 34 444 150 Z" fill="url(#hatg)"/>
+  <rect x="188" y="140" width="264" height="34" rx="17" fill="#f3fff5"/>
+  <path d="M444 150 Q520 118 502 66" stroke="url(#hatg)" stroke-width="30" fill="none" stroke-linecap="round"/>
+  <circle cx="502" cy="62" r="24" fill="#f3fff5"/>
+</svg>
