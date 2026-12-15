@@ -1,0 +1,22 @@
+# Default exclusion patterns for Ashna Web Sandbox workspace snapshots.
+# Rebuildable dependency and cache directories stay on the MicroVM's local 16 GB NVMe disk
+# across Firecracker suspend/resume (up to 8h), while source files, .git/, and deliverables
+# are persisted to regional S3 in compact tar.zst archives.
+
+node_modules/
+.pnpm-store/
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.next/
+.turbo/
+.cache/
+dist/
+build/
+target/
+*.pyc
+*.pyo
+*.tmp
